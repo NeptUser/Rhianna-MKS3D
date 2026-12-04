@@ -1,58 +1,44 @@
-<h1 align="left">
-    <a href="https://github.com/StudioSaturn/MKS3D">MKS3D</a>
-</h1>
+# 🖨️ Rihanna: impressora 3D HyperCube (MKS TinyBee)
 
-<h2 align="left">
-    <a href="https://github.com/NeptUser/Rhianna-MKS3D">Créditos</a>
-</h2>
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow) ![Marlin](https://img.shields.io/badge/Marlin-2.1.x-blue) ![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?logo=platformio&logoColor=white)
 
-- Firmware original: [Marlin](https://marlinfw.org/docs/basics/introduction.html)
-- Configuração inicial: [Studio Saturn](https://github.com/StudioSaturn/MKS3D)
-- Atualização 2: [Rutileno Gabriel](https://github.com/BigLeno)
-- Atualização 3: [Pedro Albuquerque](https://github.com/NeptUser)
+> 🚧 **Projeto em desenvolvimento**: as configurações ainda estão sendo ajustadas.
 
->Tendo em vista que o Studio Saturn foi descontinuado e novos colaboradores estão participando do desenvolvimento da impressora, o firmware foi movido de repositório afim de facilitar o versionamento e atualização das configurações da impressora, entretando é possivel acessar o repositório original [neste link](https://github.com/StudioSaturn/MKS3D)
+Firmware Marlin da impressora 3D **"Rihanna"**, de estrutura **HyperCube (CoreXY)**, com placa-mãe **[MKS TinyBee v1.0](https://github.com/makerbase-mks/MKS-TinyBee)**. A TinyBee, baseada em ESP32, permite controlar a impressora pela rede, uma aplicação de Internet das Coisas (IoT) alinhada aos objetivos do Laboratório de Automação e Robótica (LAR) da UFRN.
 
-<h2 align="left">
-    <a href="https://github.com/NeptUser/Rhianna-MKS3D">Descrição do Projeto</a>
-</h2>
+O projeto começou no [Studio Saturn](https://github.com/StudioSaturn/MKS3D). Quando o Studio Saturn foi descontinuado, o firmware veio para este repositório para facilitar o versionamento com os novos colaboradores.
 
->Desenvolvimento de uma Impressora 3D de estrutura HyperCube, por meio do uso da Mainboard MKS TinyBee V1.0 e firmware Marlin, a MKS TinyBee é compativel com o acesso remoto, sendo uma aplicação do conceito de internet das coisas (IOT). As tecnologias de IoT se apresentam como um setor extremamente aquecido, onde o desenvolvimento de dispositivos compatíveis com a Internet das Coisas se relaciona diretamente com os objetivos visados no laboratório de automação e robótica (LAR), localizado na Univesidade Federal do Rio Grande do Norte (UFRN).
+## Características
 
-<h1 align="left">
-    <a href="https://github.com/NeptUser/Rhianna-MKS3D">Atualização - 11/10/23</a>
-</h1>
+| Item | Valor |
+| --- | --- |
+| Cinemática | CoreXY (HyperCube) |
+| Placa | MKS TinyBee v1.0 |
+| Área de impressão | 240 × 240 × 200 mm |
+| Nivelamento | Mesh Bed Leveling (manual) |
+| Conectividade | Wi-Fi via ESP3D |
 
-> Configurações alteradas para adição de recursos de mesh bed leveling(compensação de desnível) e UUID e atualização das configurações para ccorreção de erros.
+## Histórico
 
-<h2 align="left">
-    <a href="https://github.com/NeptUser/Rhianna-MKS3D">Ferramentas Utilizadas</a>
-</h2>
+| Versão | Responsável | Mudanças |
+| --- | --- | --- |
+| Configuração inicial | [Studio Saturn](https://github.com/StudioSaturn/MKS3D) | Primeira configuração |
+| Atualização 2 | [Rutileno Gabriel](https://github.com/BigLeno) | Ajustes de configuração |
+| Atualização 3 (11/10/2023) | [Pedro Albuquerque](https://github.com/NeptUser) | Mesh bed leveling, UUID e correção de erros |
 
+## Como compilar e gravar
 
- >Principais ferramentas e soluções encontradas, até o dado momento, para ser possível prosseguir com o projeto.
+```bash
+pio run -e mks_tinybee -t upload
+```
 
-  <br>
-    
-- [Marlin Firmware](https://marlinfw.org/docs/basics/introduction.html)
-- [Makerbase MKS TinyBee Documentation](https://github.com/makerbase-mks/MKS-TinyBee)
-- [Visual Studio Code (VSCode)](https://code.visualstudio.com/)
-- [PlatformIO Extension for VSCode](https://platformio.org/)
+Ferramentas: [VS Code](https://code.visualstudio.com/) + [PlatformIO](https://platformio.org/). Veja também a [documentação da MKS TinyBee](https://github.com/makerbase-mks/MKS-TinyBee).
 
+## Créditos
 
-<h2 align="left">
-    <a href="https://github.com/NeptUser/Rhianna-MKS3D">Status do Projeto</a>
-</h2>
+Baseado no firmware open source [Marlin](https://marlinfw.org/) (licença GPL-3.0, veja [`LICENSE`](LICENSE)). A documentação original do Marlin está em [marlinfw.org](https://marlinfw.org/docs/basics/introduction.html).
 
- 
->🚧   Projeto em desenvolvimento contínuo  🚧
+## Autores
 
-
-<h2 align="left">
-    <a href="https://github.com/NeptUser/Rhianna-MKS3D">Autores</a>
-</h2>
-
->Responsáveis pelo projeto
-
-| [<img src="https://avatars.githubusercontent.com/u/92885893?v=4" width=115><br><sub>Rutileno Gabriel</sub>](https://github.com/BigLeno) | [<img src="https://avatars.githubusercontent.com/u/25187825?v=4" width=115><br><sub>Luis Martins</sub>](https://github.com/luissssmartins) | [<img src="https://avatars.githubusercontent.com/u/73067899?v=4" width=115><br><sub>Pedro Albuquerque</sub>](https://github.com/NeptUser) |
+| [<img src="https://avatars.githubusercontent.com/u/92885893?v=4" width=100><br><sub>Rutileno Gabriel</sub>](https://github.com/BigLeno) | [<img src="https://avatars.githubusercontent.com/u/25187825?v=4" width=100><br><sub>Luis Martins</sub>](https://github.com/luissssmartins) | [<img src="https://avatars.githubusercontent.com/u/73067899?v=4" width=100><br><sub>Pedro Albuquerque</sub>](https://github.com/NeptUser) |
 | :---: | :---: | :---: |
